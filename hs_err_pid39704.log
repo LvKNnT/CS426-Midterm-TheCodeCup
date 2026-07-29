@@ -1,0 +1,180 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Zero Based Compressed Oops mode in which the Java heap is
+#     placed in the first 32GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 32GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (memory/allocation.inline.hpp:61), pid=39704, tid=0x00000000000080b4
+#
+# JRE version:  (8.0_451) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.451-b10 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000020862302800):  JavaThread "Unknown thread" [_thread_in_vm, id=32948, stack(0x0000003007e00000,0x0000003007f00000)]
+
+Stack: [0x0000003007e00000,0x0000003007f00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x34bd89]
+V  [jvm.dll+0x2890f2]
+V  [jvm.dll+0x289cc0]
+V  [jvm.dll+0x27dc95]
+V  [jvm.dll+0x4fad]
+V  [jvm.dll+0x3e8d92]
+V  [jvm.dll+0x3e9c67]
+V  [jvm.dll+0x3e5817]
+V  [jvm.dll+0x104e0f]
+V  [jvm.dll+0x21819b]
+V  [jvm.dll+0x24900a]
+V  [jvm.dll+0x16c2d6]
+C  [java.exe+0x2412]
+C  [java.exe+0x193f2]
+C  [KERNEL32.DLL+0x2e957]
+C  [ntdll.dll+0xaad6c]
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x0000020862302800 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=32948, stack(0x0000003007e00000,0x0000003007f00000)]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+heap address: 0x0000000644400000, size: 6076 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x00000007c0000000
+
+Heap:
+ PSYoungGen      total 113664K, used 1955K [0x0000000741700000, 0x0000000749580000, 0x00000007c0000000)
+  eden space 97792K, 2% used [0x0000000741700000,0x00000007418e8f68,0x0000000747680000)
+  from space 15872K, 0% used [0x0000000748600000,0x0000000748600000,0x0000000749580000)
+  to   space 15872K, 0% used [0x0000000747680000,0x0000000747680000,0x0000000748600000)
+ ParOldGen       total 259584K, used 0K [0x0000000644400000, 0x0000000654180000, 0x0000000741700000)
+  object space 259584K, 0% used [0x0000000644400000,0x0000000644400000,0x0000000654180000)
+ Metaspace       used 752K, capacity 4480K, committed 4480K, reserved 1056768K
+  class space    used 76K, capacity 384K, committed 384K, reserved 1048576K
+
+Card table byte_map: [0x0000020873290000,0x0000020873e70000] byte_map_base: 0x000002087006e000
+
+Marking Bits: (ParMarkBitMap*) 0x00007ffa29390200
+ Begin Bits: [0x0000020800000000, 0x0000020805ef0000)
+ End Bits:   [0x0000020805ef0000, 0x000002080bde0000)
+
+Polling page: 0x0000020863ea0000
+
+CodeCache: size=245760Kb used=329Kb max_used=329Kb free=245430Kb
+ bounds [0x0000020863ed0000, 0x0000020864140000, 0x0000020872ed0000]
+ total_blobs=58 nmethods=0 adapters=38
+ compilation: enabled
+
+Compilation events (0 events):
+No events
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (10 events):
+Event: 0.015 loading class java/lang/Short
+Event: 0.015 loading class java/lang/Short done
+Event: 0.015 loading class java/lang/Integer
+Event: 0.015 loading class java/lang/Integer done
+Event: 0.015 loading class java/lang/Long
+Event: 0.015 loading class java/lang/Long done
+Event: 0.015 loading class java/lang/NullPointerException
+Event: 0.015 loading class java/lang/NullPointerException done
+Event: 0.015 loading class java/lang/ArithmeticException
+Event: 0.015 loading class java/lang/ArithmeticException done
+
+
+Dynamic libraries:
+0x00007ff6a9c30000 - 0x00007ff6a9c7f000 	C:\Program Files\Java\jre1.8.0_451\bin\java.exe
+0x00007ffafb120000 - 0x00007ffafb386000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffaf9800000 - 0x00007ffaf98c9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffaf8a40000 - 0x00007ffaf8e3e000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffafb020000 - 0x00007ffafb0d7000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffaf99f0000 - 0x00007ffaf9a99000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffaf9df0000 - 0x00007ffaf9e9a000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffaf98d0000 - 0x00007ffaf99e8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffaf9090000 - 0x00007ffaf9257000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffaf8830000 - 0x00007ffaf8857000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffafa720000 - 0x00007ffafa74b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffaf8860000 - 0x00007ffaf898a000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffaf8990000 - 0x00007ffaf8a33000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffaf8550000 - 0x00007ffaf869c000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffadc6a0000 - 0x00007ffadc932000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8875_none_3e0d5d42e32fe9dd\COMCTL32.dll
+0x00007ffafa840000 - 0x00007ffafa872000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffabb020000 - 0x00007ffabb03b000 	C:\Program Files\Java\jre1.8.0_451\bin\vcruntime140.dll
+0x00007ffac4c60000 - 0x00007ffac4c6c000 	C:\Program Files\Java\jre1.8.0_451\bin\vcruntime140_1.dll
+0x00007ffa804f0000 - 0x00007ffa8057e000 	C:\Program Files\Java\jre1.8.0_451\bin\msvcp140.dll
+0x00007ffa28b60000 - 0x00007ffa2940a000 	C:\Program Files\Java\jre1.8.0_451\bin\server\jvm.dll
+0x00007ffaf8e50000 - 0x00007ffaf8e58000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffaeca80000 - 0x00007ffaecab6000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffadb7e0000 - 0x00007ffadb7ea000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffaf1d70000 - 0x00007ffaf1d7b000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffaf9740000 - 0x00007ffaf97c0000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffaf6ff0000 - 0x00007ffaf700b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffa859e0000 - 0x00007ffa859f0000 	C:\Program Files\Java\jre1.8.0_451\bin\verify.dll
+0x00007ffa804c0000 - 0x00007ffa804eb000 	C:\Program Files\Java\jre1.8.0_451\bin\java.dll
+0x00007ffa804a0000 - 0x00007ffa804b8000 	C:\Program Files\Java\jre1.8.0_451\bin\zip.dll
+0x00007ffaf5840000 - 0x00007ffaf5a82000 	C:\WINDOWS\SYSTEM32\dbghelp.dll
+0x00007ffaf92b0000 - 0x00007ffaf9633000 	C:\WINDOWS\System32\combase.dll
+0x00007ffafa4a0000 - 0x00007ffafa579000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffaf8340000 - 0x00007ffaf83ec000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+
+VM Arguments:
+java_command: <unknown>
+java_class_path (initial): .
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+USERNAME=Admin
+SHELL=D:\Code\Git\bin\bash.exe
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 11 , 64 bit Build 26100 (10.0.26100.8875)
+
+CPU:total 20 (initial active 20) (10 cores per cpu, 2 threads per core) family 6 model 183 stepping 1, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 24883064k(1793936k free), swap 46815092k(187748k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.451-b10) for windows-amd64 JRE (1.8.0_451-b10), built on Apr  5 2025 03:18:54 by "java_re" with MS VC++ 17.6 (VS2022)
+
+time: Tue Jul 21 01:48:47 2026
+timezone: SE Asia Standard Time
+elapsed time: 0.284742 seconds (0d 0h 0m 0s)
+

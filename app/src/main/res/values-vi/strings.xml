@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">TheCodeCup</string>
+    <string name="app_wordmark">The Code Cup</string>
+
+    <!-- Splash / login -->
+    <string name="login_prompt">Nhập số điện thoại để tiếp tục</string>
+    <string name="login_phone_hint">Số điện thoại</string>
+    <string name="login_continue">Tiếp tục</string>
+
+    <!-- Common -->
+    <string name="back">Quay lại</string>
+    <string name="edit">Sửa</string>
+    <string name="save">Lưu</string>
+    <string name="total">Tổng</string>
+    <string name="free">MIỄN PHÍ</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Chào buổi sáng</string>
+    <string name="greeting_afternoon">Chào buổi chiều</string>
+    <string name="greeting_evening">Chào buổi tối</string>
+    <string name="search_hint">Tìm cà phê…</string>
+    <string name="clear_search">Xóa tìm kiếm</string>
+    <string name="cd_cart">Giỏ hàng</string>
+    <string name="cd_profile">Hồ sơ</string>
+    <string name="cd_favorites_only">Chỉ yêu thích</string>
+    <string name="add_favorite">Thêm yêu thích</string>
+    <string name="remove_favorite">Bỏ yêu thích</string>
+    <string name="choose_your_coffee">Chọn cà phê của bạn</string>
+    <string name="no_coffee_found">Không tìm thấy cà phê</string>
+    <string name="no_coffee_found_sub">Thử tìm kiếm khác hoặc bỏ bộ lọc yêu thích.</string>
+    <string name="switch_language">Đổi ngôn ngữ</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_rewards">Ưu đãi</string>
+    <string name="nav_orders">Đơn hàng</string>
+
+    <!-- Details -->
+    <string name="details_title">Chi tiết</string>
+    <string name="cart_preview">Xem giỏ hàng</string>
+    <string name="total_amount">Tổng tiền</string>
+    <string name="add_to_cart">Thêm vào giỏ</string>
+    <string name="opt_shot">Shot</string>
+    <string name="opt_select">Chọn</string>
+    <string name="opt_size">Cỡ</string>
+    <string name="opt_ice">Đá</string>
+    <string name="your_cart">Giỏ hàng của bạn</string>
+    <string name="cart_empty_inline">Giỏ hàng trống.</string>
+    <string name="decrease_qty">Giảm số lượng</string>
+    <string name="increase_qty">Tăng số lượng</string>
+    <string name="note_label">Ghi chú (tùy chọn)</string>
+    <string name="note_hint">vd: nóng hơn, sữa yến mạch</string>
+    <string name="added_to_cart">Đã thêm vào giỏ</string>
+    <string name="claim_free_coffee">Nhận cà phê miễn phí</string>
+
+    <!-- Cart -->
+    <string name="my_cart">Giỏ hàng</string>
+    <string name="total_price">Tổng giá</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="cart_empty_title">Giỏ hàng của bạn trống</string>
+    <string name="cart_empty_sub">Thêm một ly cà phê từ thực đơn để bắt đầu.</string>
+    <string name="remove">Xóa</string>
+    <string name="removed_from_cart">Đã xóa %1$s khỏi giỏ hàng</string>
+    <string name="points_to_earn">Bạn sẽ nhận %1$d điểm</string>
+    <string name="checkout_title">Thanh toán</string>
+    <string name="delivery_to">Giao đến</string>
+    <string name="use_saved_address">Dùng địa chỉ đã lưu</string>
+    <string name="use_other_address">Giao đến địa chỉ khác</string>
+    <string name="address_hint">Nhập địa chỉ giao hàng</string>
+    <string name="place_order">Đặt hàng</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Bỏ qua</string>
+    <string name="onboarding_next">Tiếp</string>
+    <string name="onboarding_get_started">Bắt đầu</string>
+    <string name="ob1_title">Đặt hàng trong vài giây</string>
+    <string name="ob1_sub">Xem thực đơn, tùy chỉnh đồ uống và thanh toán — ngay trên điện thoại.</string>
+    <string name="ob2_title">Tích điểm mỗi ly</string>
+    <string name="ob2_sub">Mỗi đơn hàng đóng tem thẻ tích điểm và cộng điểm thưởng tự động.</string>
+    <string name="ob3_title">Đổi đồ uống miễn phí</string>
+    <string name="ob3_sub">Đổi điểm lấy cà phê miễn phí bất cứ khi nào bạn muốn.</string>
+
+    <!-- Order success -->
+    <string name="order_success">Đặt hàng thành công</string>
+    <string name="order_success_sub">Đơn hàng của bạn đã được đặt thành công.\nĐể xem chi tiết, vào Đơn hàng của tôi.</string>
+    <string name="track_my_order">Theo dõi đơn hàng</string>
+
+    <!-- My orders -->
+    <string name="my_orders">Đơn hàng của tôi</string>
+    <string name="tab_ongoing">Đang xử lý</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="no_ongoing">Không có đơn đang xử lý</string>
+    <string name="no_ongoing_sub">Đặt hàng và theo dõi tại đây.</string>
+    <string name="no_history">Chưa có đơn hàng nào</string>
+    <string name="no_history_sub">Các đơn đã nhận sẽ hiển thị ở đây.</string>
+    <string name="status_ongoing">ĐANG XỬ LÝ</string>
+    <string name="status_completed">HOÀN TẤT</string>
+    <string name="order_received">Đã nhận hàng! +%1$d điểm</string>
+    <string name="mark_received">Đã nhận</string>
+    <string name="swipe_to_confirm">Vuốt sang trái để xác nhận</string>
+    <string name="reorder">Đặt lại</string>
+    <string name="order_summary_more">%1$s +%2$d món khác</string>
+
+    <!-- Order detail -->
+    <string name="order_detail_title">Chi tiết đơn hàng</string>
+    <string name="order_not_found">Không tìm thấy đơn hàng.</string>
+    <string name="items">Sản phẩm</string>
+    <string name="subtotal">Tạm tính</string>
+    <string name="points_earned">Điểm nhận được</string>
+    <string name="ordered_at">Đặt lúc</string>
+    <string name="qty_prefix">SL</string>
+    <string name="note_prefix">Ghi chú</string>
+
+    <!-- Rewards -->
+    <string name="rewards">Ưu đãi</string>
+    <string name="my_points">Điểm của tôi</string>
+    <string name="redeem_drinks">Đổi đồ uống</string>
+    <string name="history_rewards">Lịch sử ưu đãi</string>
+    <string name="rewards_empty">Hoàn tất đơn hàng để bắt đầu tích điểm.</string>
+    <string name="pts_earned_suffix">+%1$d Điểm</string>
+    <string name="loyalty_card">Thẻ tích điểm</string>
+    <string name="loyalty_progress">%1$d / %2$d</string>
+    <string name="loyalty_view_hint">Chạm để xem thẻ tích điểm</string>
+    <string name="loyalty_ready_hint">Thẻ đã đầy — chạm để nhận cà phê miễn phí!</string>
+
+    <!-- Loyalty detail -->
+    <string name="loyalty_title">Thẻ tích điểm</string>
+    <string name="loyalty_subtitle">Tích đủ 8 tem để nhận cà phê miễn phí.</string>
+    <string name="stamps_earned">%1$d đã tích</string>
+    <string name="stamps_to_go">còn %1$d</string>
+    <string name="earned_label">Đã tích</string>
+    <string name="to_go_label">Còn lại</string>
+    <string name="loyalty_total_points">Điểm</string>
+    <string name="loyalty_congrats_title">Chúc mừng!</string>
+    <string name="loyalty_congrats_sub">Thẻ của bạn đã đầy. Chọn cà phê miễn phí và chúng tôi sẽ thêm vào giỏ.</string>
+    <string name="choose_free_coffee">Chọn cà phê miễn phí</string>
+    <string name="redeem_free_coffee">Nhận cà phê miễn phí</string>
+    <string name="loyalty_keep_going">Tích thêm %1$d tem để nhận cà phê miễn phí.</string>
+
+    <!-- Redeem -->
+    <string name="redeem">Đổi thưởng</string>
+    <string name="available_points">Điểm khả dụng</string>
+    <string name="valid_until_redeemed">Có hiệu lực đến khi đổi</string>
+    <string name="pts_cost">%1$d điểm</string>
+    <string name="redeemed_success">Đã đổi! Thêm vào giỏ hàng của bạn.</string>
+    <string name="not_enough_points">Chưa đủ điểm.</string>
+    <string name="congrats_title">Chúc mừng!</string>
+    <string name="congrats_redeemed">Bạn đã đổi %1$s.</string>
+    <string name="congrats_collected">Đã thêm vào lịch sử ưu đãi của bạn — chúc ngon miệng!</string>
+    <string name="congrats_done">Xong</string>
+    <string name="redeemed_label">Đã đổi</string>
+
+    <!-- Profile -->
+    <string name="profile">Hồ sơ</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="email">Email</string>
+    <string name="address">Địa chỉ</string>
+    <string name="profile_updated">Đã cập nhật hồ sơ</string>
+    <string name="appearance">Giao diện</string>
+    <string name="theme_system">Hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="change_photo">Đổi ảnh</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="lang_english">English</string>
+    <string name="lang_vietnamese">Tiếng Việt</string>
+</resources>

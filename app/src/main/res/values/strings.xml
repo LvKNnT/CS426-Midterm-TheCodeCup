@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">TheCodeCup</string>
+    <string name="app_wordmark">The Code Cup</string>
+
+    <!-- Splash / login -->
+    <string name="login_prompt">Enter your phone number to continue</string>
+    <string name="login_phone_hint">Phone number</string>
+    <string name="login_continue">Continue</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="total">Total</string>
+    <string name="free">FREE</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="search_hint">Search coffee…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="cd_cart">Cart</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_favorites_only">Favorites only</string>
+    <string name="add_favorite">Add favorite</string>
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="choose_your_coffee">Choose your coffee</string>
+    <string name="no_coffee_found">No coffee found</string>
+    <string name="no_coffee_found_sub">Try a different search or clear the favorites filter.</string>
+    <string name="switch_language">Switch language</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_orders">Orders</string>
+
+    <!-- Details -->
+    <string name="details_title">Details</string>
+    <string name="cart_preview">Cart preview</string>
+    <string name="total_amount">Total Amount</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="opt_shot">Shot</string>
+    <string name="opt_select">Select</string>
+    <string name="opt_size">Size</string>
+    <string name="opt_ice">Ice</string>
+    <string name="your_cart">Your Cart</string>
+    <string name="cart_empty_inline">Your cart is empty.</string>
+    <string name="decrease_qty">Decrease quantity</string>
+    <string name="increase_qty">Increase quantity</string>
+    <string name="note_label">Special instructions (optional)</string>
+    <string name="note_hint">e.g. extra hot, oat milk</string>
+    <string name="added_to_cart">Added to cart</string>
+    <string name="claim_free_coffee">Claim free coffee</string>
+
+    <!-- Cart -->
+    <string name="my_cart">My Cart</string>
+    <string name="total_price">Total Price</string>
+    <string name="checkout">Checkout</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_sub">Add a coffee from the menu to get started.</string>
+    <string name="remove">Remove</string>
+    <string name="removed_from_cart">Removed %1$s from cart</string>
+    <string name="points_to_earn">You\'ll earn %1$d points</string>
+    <string name="checkout_title">Checkout</string>
+    <string name="delivery_to">Deliver to</string>
+    <string name="use_saved_address">Use my saved address</string>
+    <string name="use_other_address">Deliver to another address</string>
+    <string name="address_hint">Enter delivery address</string>
+    <string name="place_order">Place order</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="ob1_title">Order in seconds</string>
+    <string name="ob1_sub">Browse the menu, customize your drink, and check out — all from your pocket.</string>
+    <string name="ob2_title">Earn every cup</string>
+    <string name="ob2_sub">Every order stamps your loyalty card and stacks up reward points automatically.</string>
+    <string name="ob3_title">Redeem for free drinks</string>
+    <string name="ob3_sub">Cash in your points for a free coffee whenever you\'re ready.</string>
+
+    <!-- Order success -->
+    <string name="order_success">Order Success</string>
+    <string name="order_success_sub">Your order has been placed successfully.\nFor more details, go to my orders.</string>
+    <string name="track_my_order">Track My Order</string>
+
+    <!-- My orders -->
+    <string name="my_orders">My Orders</string>
+    <string name="tab_ongoing">On going</string>
+    <string name="tab_history">History</string>
+    <string name="no_ongoing">No ongoing orders</string>
+    <string name="no_ongoing_sub">Place an order and track it here.</string>
+    <string name="no_history">No past orders yet</string>
+    <string name="no_history_sub">Orders you\'ve received will show up here.</string>
+    <string name="status_ongoing">ONGOING</string>
+    <string name="status_completed">COMPLETED</string>
+    <string name="order_received">Order received! +%1$d pts earned</string>
+    <string name="mark_received">Mark as received</string>
+    <string name="swipe_to_confirm">Swipe left to confirm</string>
+    <string name="reorder">Reorder</string>
+    <string name="order_summary_more">%1$s +%2$d more</string>
+
+    <!-- Order detail -->
+    <string name="order_detail_title">Order details</string>
+    <string name="order_not_found">Order not found.</string>
+    <string name="items">Items</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="points_earned">Points earned</string>
+    <string name="ordered_at">Ordered</string>
+    <string name="qty_prefix">Qty</string>
+    <string name="note_prefix">Note</string>
+
+    <!-- Rewards -->
+    <string name="rewards">Rewards</string>
+    <string name="my_points">My Points</string>
+    <string name="redeem_drinks">Redeem drinks</string>
+    <string name="history_rewards">History Rewards</string>
+    <string name="rewards_empty">Complete an order to start earning points.</string>
+    <string name="pts_earned_suffix">+%1$d Pts</string>
+    <string name="loyalty_card">Loyalty card</string>
+    <string name="loyalty_progress">%1$d / %2$d</string>
+    <string name="loyalty_view_hint">Tap to view your loyalty card</string>
+    <string name="loyalty_ready_hint">Your card is full — tap to claim your free coffee!</string>
+
+    <!-- Loyalty detail -->
+    <string name="loyalty_title">Loyalty card</string>
+    <string name="loyalty_subtitle">Collect 8 stamps to earn a free coffee.</string>
+    <string name="stamps_earned">%1$d earned</string>
+    <string name="stamps_to_go">%1$d to go</string>
+    <string name="earned_label">Earned</string>
+    <string name="to_go_label">To go</string>
+    <string name="loyalty_total_points">Points</string>
+    <string name="loyalty_congrats_title">Congratulations!</string>
+    <string name="loyalty_congrats_sub">Your card is full. Pick your free coffee and we\'ll add it to your cart.</string>
+    <string name="choose_free_coffee">Choose your free coffee</string>
+    <string name="redeem_free_coffee">Redeem free coffee</string>
+    <string name="loyalty_keep_going">Collect %1$d more to earn your free coffee.</string>
+
+    <!-- Redeem -->
+    <string name="redeem">Redeem</string>
+    <string name="available_points">Available points</string>
+    <string name="valid_until_redeemed">Valid until redeemed</string>
+    <string name="pts_cost">%1$d pts</string>
+    <string name="redeemed_success">Redeemed! Added to your cart.</string>
+    <string name="not_enough_points">Not enough points yet.</string>
+    <string name="congrats_title">Congratulations!</string>
+    <string name="congrats_redeemed">You\'ve redeemed a %1$s.</string>
+    <string name="congrats_collected">It\'s been added to your rewards history — enjoy!</string>
+    <string name="congrats_done">Done</string>
+    <string name="redeemed_label">Redeemed</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="full_name">Full name</string>
+    <string name="phone_number">Phone number</string>
+    <string name="email">Email</string>
+    <string name="address">Address</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="change_photo">Change photo</string>
+    <string name="language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_vietnamese">Tiếng Việt</string>
+</resources>
